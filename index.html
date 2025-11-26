@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>U20221253</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Samsung Music — Edwin Del Cid</h1>
+
+    <div class="main-container">
+
+        <!-- CONTROLES -->
+        <div class="controls-column">
+
+            <div class="section-box">
+                <div class="album-art-big"></div>
+
+                <button id="load-mp3">Cargar MP3</button>
+
+                <p id="now-playing">Ahora suena: Nada</p>
+
+                <audio id="audio-player" controls></audio>
+
+                <div class="extra-controls">
+                    <button id="prev-btn">⏮</button>
+                    <button id="next-btn">⏭</button>
+                    <button id="repeat-btn">Repetir</button>
+                </div>
+            </div>
+
+            <p id="status">Estado: Listo</p>
+        </div>
+
+        <!-- PLAYLIST -->
+        <div class="playlist-column">
+            <h2>Mi Lista</h2>
+            <ul id="playlist-ui"></ul>
+        </div>
+    </div>
+
+    <!-- MINI PLAYER -->
+    <div id="mini-player">
+        <div class="album-art-mini"></div>
+        <span id="mini-player-title">Nada en reproducción</span>
+        <button id="mini-next">⏭</button>
+    </div>
+
+    <script src="./renderer.js"></script>
+</body>
+</html>
